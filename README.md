@@ -1,52 +1,43 @@
 # Hi, I'm Ebube 👋
 
-**Aspiring AppSec engineer, building toward AI security.**
-Self-taught. I learn by building real tools, breaking them, and then defending them.
+**Backend engineer in training, building Python and Django applications with security built in.**
+Former project manager. Self-taught. I learn by building, testing, breaking and fixing
 
-I'm working through a structured roadmap, from network fundamentals up to securing AI systems, and I publish every project here as I go.
+I'm working through a structured roadmap, and I publish every project here as I go.
 
 ---
 
 ## 🎯 What I'm focused on
 
-- **Now:** application security fundamentals, network tooling, secure coding in Python
-- **Next:** web app security, cloud security, CI/CD and DevSecOps
-- **Long-term:** securing AI systems, including LLM and agent security (prompt injection, data leakage, insecure tool use)
+- Building BankLite: a banking-style API with Django, PostgreSQL, tests and CI
+- Studying: SQL and PostgreSQL, Django REST Framework, testing, system design
+- Practising data structures and algorithms weekly
 
-My approach: **Build → Break → Defend → Automate → Scale → Architect**
+My approach: **Build → Break → Fix → Automate → Scale → Architect**
 
 ---
 
 ## 🔨 Currently building
 
-| Project | What it does | Status |
+| Project | What it shows | Status |
 |---------|--------------|--------|
-| [NetProbe](https://github.com/Ableboy/application-security-sandbox/tree/main/netprobe) | Network scanning and probing tool in Python | 🚧 In progress |
-
-Full roadmap and all projects: **[application-security-sandbox](https://github.com/Ableboy/application-security-sandbox)**
+| [BankLite](https://github.com/Ableboy/application-security-sandbox/tree/main/BankLite) | Django, REST API, PostgreSQL, transactions, auth, tests | 🚧 In progress |
+| [application-security-sandbox](https://github.com/Ableboy/application-security-sandbox) | Python security tooling and labs | 🚧 Ongoing |
+| [Password-Checker](https://github.com/Ableboy/) | Python basics, input handling | Done |
 
 ---
-
-## 🗺️ Roadmap
-
-| Phase | Focus | Status |
-|-------|-------|--------|
-| 1 | Network security tooling | 🚧 In progress |
-| 2 | Web application security | ⏳ Planned |
-| 3 | AppSec, cloud, and DevSecOps | ⏳ Planned |
-| 4 | AI and LLM security | ⏳ Planned |
-
 ---
 
 ## 🧰 Tools and skills
 
-**Working with:** Python · Git and GitHub · Kali Linux · virtual machine labs · networking basics
-**Learning:** web app security (OWASP Top 10) · cloud security · LLM security (OWASP Top 10 for LLM Applications)
+**Working with:** Python, Git and GitHub, SQL, Django, DRF, testing, Redis, Celery, Docker, CI/CD, FastAPI, virtual machine labs, networking basics, distributed patterns, production engineering, open source, interview readiness
+
+**EndPoint:** application security, cloud security and AI security
 
 *(I only list what I actually use. This list grows as the projects do.)*
 
 ---
-
+---
 ## ✍️ Writing
 
 Short write-ups on what I build and what broke along the way. *Coming soon.*
@@ -55,8 +46,8 @@ Short write-ups on what I build and what broke along the way. *Coming soon.*
 
 ## 🤝 Open to
 
-- Junior AppSec / security engineering roles (remote-friendly)
-- Small paid projects: security tooling, automation, and Python scripting
+- Junior backend and Python developer roles (remote-friendly)
+- Small paid projects: APIs, automation, data scripts
 
 ---
 
