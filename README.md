@@ -22,7 +22,7 @@ My approach: **Build → Break → Fix → Automate → Scale → Architect**
 | Project | What it shows | Status |
 |---------|--------------|--------|
 | [BankLite](https://github.com/Ableboy/application-security-sandbox/tree/main/BankLite) | Django, REST API, PostgreSQL, transactions, auth, tests | 🚧 In progress |
-| [application-security-sandbox](https://github.com/Ableboy/application-security-sandbox) | Python security tooling and labs | 🚧 Ongoing |
+
 | [Password-Checker](https://github.com/Ableboy/) | Python basics, input handling | Done |
 
 ---
