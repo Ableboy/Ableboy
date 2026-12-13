@@ -23,8 +23,6 @@ My approach: **Build → Break → Fix → Automate → Scale → Architect**
 |---------|--------------|--------|
 | [BankLite](https://github.com/Ableboy/application-security-sandbox/tree/main/BankLite) | Django, REST API, PostgreSQL, transactions, auth, tests | 🚧 In progress |
 
-| [Password-Checker](https://github.com/Ableboy/) | Python basics, input handling | Done |
-
 ---
 ---
 
